@@ -2,6 +2,8 @@
 
 Jogo de adivinhação feito com JavaScript puro: descubra o número secreto entre 1 e 50 com o menor número de tentativas. Desenvolvi o projeto acompanhando as aulas do curso de lógica de programação com JavaScript da Alura.
 
+🔗 **[Jogar agora](https://joannaper.github.io/numero-secreto/)**
+
 ## 🎮 Como funciona
 
 1. O jogo sorteia um número de 1 a 50.
@@ -22,7 +24,7 @@ Jogo de adivinhação feito com JavaScript puro: descubra o número secreto entr
 - JavaScript
 - HTML5
 - CSS3 com Flexbox e media queries
-- [ResponsiveVoice](https://responsivevoice.org/) para a leitura em voz alta
+- Web Speech API, o recurso de voz do próprio navegador
 
 ## 💡 O que pratiquei
 
@@ -32,7 +34,9 @@ Jogo de adivinhação feito com JavaScript puro: descubra o número secreto entr
 
 ## ▶️ Como jogar
 
-Baixe ou clone o repositório e abra o arquivo `index.html` no navegador, com acesso à internet para carregar a voz.
+Jogue direto no navegador: **[joannaper.github.io/numero-secreto](https://joannaper.github.io/numero-secreto/)**
+
+Para rodar no seu computador, clone o repositório e abra o arquivo `index.html`:
 
 ```bash
 git clone https://github.com/Joannaper/numero-secreto.git

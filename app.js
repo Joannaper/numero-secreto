@@ -6,7 +6,17 @@ let tentativas = 1;
 function exibirTextoNaTela(tag, texto) {
     let campo = document.querySelector(tag);
     campo.innerHTML = texto;
-    responsiveVoice.speak(texto, 'Brazilian Portuguese Female', {rate:1.2});
+    falarTexto(texto);
+}
+
+function falarTexto(texto) {
+    if (!('speechSynthesis' in window)) {
+        return;
+    }
+    let fala = new SpeechSynthesisUtterance(texto);
+    fala.lang = 'pt-BR';
+    fala.rate = 1.2;
+    window.speechSynthesis.speak(fala);
 }
 
 function exibirMensagemInicial() {
